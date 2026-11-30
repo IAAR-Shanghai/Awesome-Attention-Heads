@@ -128,6 +128,22 @@ Papers below are ordered by **publication date**:
       </td>
   </tr>
   <tr>
+    <td rowspan="2" style="width: 15%;">2025-02-03</td>
+    <td style="width: 55%;"><strong>Knowing When to Stop: Efficient Context Processing via Latent Sufficiency Signals</strong></td>
+    <td style="width: 15%;"><img src="https://img.shields.io/badge/Sufficiency_Head-blue" alt="Sufficiency Head Badge"></td>
+    <td style="width: 15%;">
+      <a href="https://arxiv.org/abs/2502.01025"><img src="https://img.shields.io/badge/NeurIPS-Paper-%23D2691E" alt="Paper Badge"></a>
+      <a href="https://github.com/ruoyuxie/when-to-stop"><img src="https://img.shields.io/badge/GitHub-Code-black?logo=github" alt="Code Badge"></a>
+    </td>
+  </tr>
+  <tr>
+      <td colspan="3">
+        • Probes latent sufficiency signals in specific attention heads to dynamically stop reading context once required evidence is captured.<br>
+        • Evaluated across 6 QA datasets (up to 40K tokens) on LLaMA, Qwen, and Mistral models (1B–70B).<br>
+        • Achieves +3.4% average accuracy gain alongside a 1.33× average token reduction (NeurIPS 2025).
+      </td>
+  </tr>
+  <tr>
     <td rowspan="2" style="width: 15%;">2025-02-10</td>
     <td style="width: 55%;"><strong>Do Attention Heads Compete or Cooperate during Counting?</strong></td>
     <td style="width: 15%;"><img src="https://img.shields.io/badge/Mixed_Head-blue" alt="Mixed Head Badge"></td>
